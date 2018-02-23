@@ -18,15 +18,7 @@ Blockchain
 
 # Introduction
 
-For developing any blockchain (Hyperledger Fabric) application, you need to setup a Hyperledger Fabric network to develop, test and execute the application. Hyperledger Fabric network can be setup in multiple ways.
-
-* Setup Hyperledger Fabric network [locally](http://hyperledger-fabric.readthedocs.io/en/release/build_network.html).
-* Use [Blockchain as a service](https://console.bluemix.net/catalog/services/blockchain) hosted on IBM Cloud. IBM Cloud provides you Blockchain as a service with a membership paid plan and recommended for production purpose.
-* Setup Hyperledger Fabric network using Kubernetes Cluster on IBM Cloud.
-
-Hosting the Hyperledger Fabric network on IBM Cloud provides you additional benefits like multiple users can work on the same setup, the setup can be used for different blockchain applications, the setup can be reused and so on. 
-
-This pattern provides you the scripts to automate the process for setting up Hyperledger Fabric network using Kubernetes Cluster on IBM Cloud.
+Blockchain is a shared, immutable ledger for recording the history of transactions. The Linux Foundation’s Hyperledger Fabric, the software implementation of blockchain IBM is committed to, is a permissioned network. For developing any blockchain application, you need to setup a development environment to create and deploy the application. This developer pattern shows you how to quickly deploy the network on Hyperledger Fabric on the IBM Cloud Container Service by using Kubernetes APIs. Cloud-hosted Hyperledger Fabric network can be leveraged for easier collaboration among team members.
  
 # Author
 
@@ -46,11 +38,17 @@ TODO
 
 # Overview
 
-This pattern demonstrates a way to setup your Hyperledger Fabric network using Kubernetes Cluster on IBM Cloud. 
+Blockchain is a shared, immutable ledger for recording the history of transactions. It promotes a new generation of transactional applications that establish trust, accountability and transparency. The Linux Foundation’s Hyperledger Fabric, the software implementation of blockchain IBM is committed to, is a permissioned network. Hyperledger Fabric is a platform for distributed ledger solutions supported by a modular architecture. 
 
-IBM Cloud Container Service allows you to create a free cluster that comes with 2 CPUs, 4 GB memory, and 1 worker node. This is called lite cluster and allows you to get familiar with and test Kubernetes capabilities. This pattern uses a lite cluster provided by IBM Cloud. This pattern provides you the scripts to automate the process for setting up Hyperledger Fabric network using Kubernetes Cluster on IBM Cloud.
+For developing any blockchain application, the very first thing is to have a development environment for Hyperledger Fabric to create and deploy the application. In the environment setup, you’ll create a small business network running Hyperledger Fabric v1.0. Hyperledger Fabric network can be setup in multiple ways.
+* Setup a [local Hyperledger Fabric network](http://hyperledger-fabric.readthedocs.io/en/release/build_network.html) using docker-compose.
+* Use [Blockchain as a service](https://console.bluemix.net/catalog/services/blockchain) hosted on IBM Cloud. 
+* Setup Hyperledger Fabric network using Kubernetes APIs on IBM Cloud
 
-Please note that the blockchain network setup on Kubernetes Cluster is good to use for demo scenarios, but for production it is recommended to use IBM Blockchain as a service hosted on IBM Cloud.
+This developer pattern demonstrates to setup your business network using Kubernetes APIs on IBM Cloud and provides a automated script end-to-end to quickly deploy the network on the IBM Cloud Container Service. 
+
+The IBM Cloud Container Service combines Docker and Kubernetes to deliver powerful tools to automate the deployment, operation, scaling, and monitoring of containerized applications over a cluster of independent compute hosts by using the Kubernetes APIs. Cloud-hosted Hyperledger Fabric network can be leveraged for easier collaboration among team members. Using this pattern, you create your development environment, and then create and deploy a blockchain application. 
+
 
 # Flow
 
