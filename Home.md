@@ -54,7 +54,7 @@ Please note that the blockchain network setup on Kubernetes Cluster is good to u
 
 # Flow
 
-![](images/architecture.png)
+![](https://github.com/IBM/blockchain-network-on-kubernetes/blob/master/images/architecture.png)
 
 1. Log in to IBM Cloud CLI and initialize IBM Cloud Container Service plugin.
 2. Set context for Kubernetes cluster usin CLI and download Kubernetes configuration files. After downloading configuration files, set KUBECONFIG environment variable.
