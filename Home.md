@@ -21,7 +21,7 @@ Blockchain
 For developing any blockchain (Hyperledger Fabric) application, you need to setup a Hyperledger Fabric network to develop, test and execute the application. Hyperledger Fabric network can be setup in multiple ways.
 
 * Setup Hyperledger Fabric network [locally](http://hyperledger-fabric.readthedocs.io/en/release/build_network.html).
-* Use Blockchain as a service hosted on IBM Cloud. IBM Cloud provides you Blockchain as a service with a membership paid plan.
+* Use [Blockchain as a service](https://console.bluemix.net/catalog/services/blockchain) hosted on IBM Cloud. IBM Cloud provides you Blockchain as a service with a membership paid plan and recommended for production purpose.
 * Setup Hyperledger Fabric network using Kubernetes Cluster on IBM Cloud.
 
 Hosting the Hyperledger Fabric network on IBM Cloud provides you additional benefits like multiple users can work on the same setup, the setup can be used for different blockchain applications, the setup can be reused and so on. 
