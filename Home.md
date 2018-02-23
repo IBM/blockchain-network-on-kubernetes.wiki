@@ -30,7 +30,7 @@ This pattern provides you the scripts to automate the process for setting up Hyp
  
 # Author
 
-By [Shikha Maheshwari]()
+By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921)
 
 # Code
 
