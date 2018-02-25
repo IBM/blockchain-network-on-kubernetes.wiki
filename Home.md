@@ -50,7 +50,7 @@ This code pattern demonstrates the steps involved in setting up your business ne
 This pattern provisions a Hyperledger Fabric network consisting of four organizations, each maintaining one peer node, and a 'solo' ordering service. To deploy your blockchain network,
 * Decide the network topology as per the need, i.e., number of organizations and number of peers per organization and number of ordering service etc. 
 * Setup your blockchain network using this pattern 
-* Start developing your blockchain applications using this deployed network. 
+* Start developing your blockchain applications for the deployed network. 
 
 # Flow
 
