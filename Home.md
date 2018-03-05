@@ -22,7 +22,7 @@ Blockchain is a shared, immutable ledger for recording the history of transactio
  
 # Author
 
-By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921), [Vijay K Sukthankar]
+By [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921), [Vijay K Sukthankar]()
 
 # Code
 
