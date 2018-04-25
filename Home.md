@@ -93,8 +93,8 @@ So start experimenting!
 
 # Links
 * [New to Blockchain](https://www.ibm.com/blockchain/what-is-blockchain.html)
-* [Read about Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/en/release/)
-* [Learn - How to build your own hyperledger fabric network locally](http://hyperledger-fabric.readthedocs.io/en/release/build_network.html)
+* [Read about Hyperledger Fabric](https://hyperledger-fabric.readthedocs.io/en/release-1.0/)
+* [Learn - How to build your own hyperledger fabric network locally](http://hyperledger-fabric.readthedocs.io/en/release-1.0/build_network.html)
 * [Kubernetes Concepts](https://kubernetes.io/docs/concepts/)
-* [Manage your deployed Blockchain Network with Hyperledger Composer](https://hyperledger.github.io/composer/managing/managingindex)
+* [Manage your deployed Blockchain Network with Hyperledger Composer](https://hyperledger.github.io/composer/latest/managing/managingindex)
 
