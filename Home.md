@@ -48,7 +48,7 @@ For developing any blockchain use-case, the very first thing is to have a develo
 This code pattern demonstrates the steps involved in setting up your business network on Hyperledger Fabric using Kubernetes APIs on IBM Cloud Container Service and provides a automated script end-to-end to quickly deploy your network. The [IBM Cloud Container Service](https://console.bluemix.net/containers-kubernetes/catalog/cluster) combines [Docker](https://docs.docker.com/get-started/) and [Kubernetes](https://kubernetes.io/) to deliver powerful tools to automate the deployment, operation, scaling, and monitoring of containerized applications over a cluster of independent compute hosts by using the Kubernetes APIs. Cloud-hosted Hyperledger Fabric network can be leveraged for easier collaboration among the team members. 
 
 This pattern provisions a Hyperledger Fabric network consisting of four organizations, each maintaining one peer node, and a 'solo' ordering service. To deploy your blockchain network,
-* Decide the network topology as per the need, i.e., number of organizations and number of peers per organization and number of ordering service etc. 
+* Decide the network topology as per the need, i.e., number of organizations and number of peers per organization and ordering service etc. 
 * Setup your blockchain network using this pattern 
 * Start developing your blockchain applications for the deployed network. 
 
