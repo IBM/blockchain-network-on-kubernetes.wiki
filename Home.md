@@ -41,7 +41,7 @@ N/A
 The world of Blockchain technology is a very exciting one. Blockchain is a shared, immutable ledger for recording the history of transactions. It promotes a new generation of transactional applications that establish trust, accountability and transparency. The Linux Foundation’s Hyperledger Fabric, the software implementation of blockchain IBM is committed to, is a permissioned network. Hyperledger Fabric is a platform for distributed ledger solutions supported by a modular architecture. 
 
 For developing any blockchain use-case, the very first thing is to have a development environment for Hyperledger Fabric to create and deploy the application. In the environment setup, you’ll create a small blockchain network running Hyperledger Fabric v1.0. Hyperledger Fabric network can be setup in multiple ways.
-* Setup a [local Hyperledger Fabric network](http://hyperledger-fabric.readthedocs.io/en/release/build_network.html) using docker-compose. 
+* Setup a [local Hyperledger Fabric network](http://hyperledger-fabric.readthedocs.io/en/release-1.0/build_network.html) using docker-compose. 
 * Use [Blockchain as a service](https://console.bluemix.net/catalog/services/blockchain) hosted on IBM Cloud. 
 * Setup Hyperledger Fabric network using Kubernetes APIs on [IBM Cloud](https://console.bluemix.net/).
 
